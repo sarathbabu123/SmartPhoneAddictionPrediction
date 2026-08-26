@@ -1,0 +1,36 @@
+# Environment variables and secrets
+.env
+*.env
+kaggle.json
+
+# Data files (Datasets)
+data/
+*.zip
+*.tar.gz
+*.parquet
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+
+# Output submissions / models / cache
+submissions/
+models/*.pkl
+models/*.joblib
+models/*.bin
+.cache/
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
